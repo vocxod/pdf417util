@@ -18,7 +18,7 @@
 pip install pdf417gen pillow
 
 Использование:
-python gen_pdf17.py [ОПЦИИ] (-t ТЕКСТ | -i ПУТЬ_К_ФАЙЛУ)
+python gen_pdf417.py [ОПЦИИ] (-t ТЕКСТ | -i ПУТЬ_К_ФАЙЛУ)
 
 
 Примеры:
